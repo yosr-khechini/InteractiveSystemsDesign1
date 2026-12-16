@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arabic speech diagnostics</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="speech-test.css" />
+  </head>
+  <body>
+    <main class="speech-test">
+      <header class="speech-test__header">
+        <div>
+          <h1>Arabic speech diagnostics</h1>
+          <p>Inspect available voices, test Arabic speech, and check the 28-word audio paths.</p>
+        </div>
+        <a href="index.html">Back to the app</a>
+      </header>
+
+      <p class="speech-test__status" data-status role="status" aria-live="polite">
+        Loading words and voices…
+      </p>
+      <p class="speech-test__error" data-error role="alert" hidden></p>
+
+      <section class="speech-test__section">
+        <h2>Speech voices</h2>
+        <label class="speech-test__voice-select">
+          Arabic voice
+          <select data-voice-select>
+            <option value="">Automatic Arabic voice</option>
+          </select>
+        </label>
+        <p data-selected-voice role="status" aria-live="polite"></p>
+        <div class="speech-test__table-wrap">
+          <table>
+            <thead>
+              <tr><th>Name</th><th>Language</th><th>Arabic</th></tr>
+            </thead>
+            <tbody data-voice-list></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="speech-test__section">
+        <h2>Speech samples</h2>
+        <div class="speech-test__samples">
+          <button type="button" data-sample="أَسَد">Play word: أَسَد</button>
+          <button type="button" data-sample="ألف">Play letter name: ألف</button>
+          <button type="button" data-sample="بَ">Play letter sound: بَ</button>
+          <button type="button" data-test-all>Test all 28 with speech</button>
+        </div>
+        <label class="speech-test__custom-phrase">
+          Custom Arabic phrase
+          <input type="text" data-custom-phrase lang="ar" dir="rtl" autocomplete="off" />
+        </label>
+        <button type="button" data-play-custom>Play custom phrase</button>
+      </section>
+
+      <section class="speech-test__section">
+        <h2>Word audio files</h2>
+        <div class="speech-test__table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Word</th><th>Word audio</th><th>Letter audio</th><th>Sound audio</th>
+              </tr>
+            </thead>
+            <tbody data-file-list></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/strings.js" defer></script>
+    <script src="js/sfx.js" defer></script>
+    <script src="js/speech.js" defer></script>
+    <script src="js/speech-test.js" defer></script>
+  </body>
+</html>

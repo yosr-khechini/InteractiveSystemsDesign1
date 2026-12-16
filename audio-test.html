@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arabic audio review</title>
+    <link rel="stylesheet" href="audio-test.css" />
+  </head>
+  <body>
+    <main class="audio-review">
+      <header class="audio-review__header">
+        <div>
+          <h1>Arabic audio review</h1>
+          <p>Listen to each word, letter name, and letter sound. Save a status and notes for every clip.</p>
+        </div>
+        <button class="audio-review__mute" data-mute-toggle type="button" aria-pressed="false">
+          <span class="mute-toggle__icon" aria-hidden="true">🔊</span>
+          <span>Mute</span>
+        </button>
+      </header>
+
+      <p class="audio-review__summary" data-summary aria-live="polite">Loading review list…</p>
+      <p class="audio-review__error" data-error role="alert" hidden></p>
+      <div class="audio-review__list" data-review-list></div>
+      <button class="audio-review__export" data-export type="button" disabled>Export review</button>
+    </main>
+
+    <script src="js/strings.js" defer></script>
+    <script src="js/sfx.js" defer></script>
+    <script src="js/speech.js" defer></script>
+    <script src="js/audio-test.js" defer></script>
+  </body>
+</html>

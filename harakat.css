@@ -1,0 +1,173 @@
+:root {
+  --letter-color: #263238;
+  --haraka-fatha: #D55E00;
+  --haraka-damma: #0072B2;
+  --haraka-kasra: #009E73;
+  --haraka-sukun: #CC79A7;
+  --haraka-shadda: #E69F00;
+  --haraka-tanwin: #56B4E9;
+}
+
+.arabic-segment {
+  color: var(--letter-color);
+}
+
+.mark-fatha {
+  color: var(--haraka-fatha);
+  -webkit-text-stroke: 0.6px var(--haraka-fatha);
+}
+
+.mark-damma {
+  color: var(--haraka-damma);
+  -webkit-text-stroke: 0.6px var(--haraka-damma);
+}
+
+.mark-kasra {
+  color: var(--haraka-kasra);
+  -webkit-text-stroke: 0.6px var(--haraka-kasra);
+}
+
+.mark-sukun {
+  color: var(--haraka-sukun);
+  -webkit-text-stroke: 0.6px var(--haraka-sukun);
+}
+
+.mark-shadda {
+  color: var(--haraka-shadda);
+  -webkit-text-stroke: 0.6px var(--haraka-shadda);
+}
+
+.mark-tanwin {
+  color: var(--haraka-tanwin);
+  -webkit-text-stroke: 0.6px var(--haraka-tanwin);
+}
+
+[data-harakat="hidden"] .mark {
+  color: transparent;
+  -webkit-text-stroke: 0;
+}
+
+.mark-hit-target {
+  position: relative;
+}
+
+.mark-hit-target::before {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+  content: "";
+}
+
+.mark-hit-target:focus-visible {
+  outline: 2px solid var(--ink, #263238);
+  outline-offset: 2px;
+}
+
+.harakat-toggle {
+  display: inline-flex;
+  flex: 0 0 auto;
+  min-width: 64px;
+  min-height: 64px;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.25rem, 0.7vw, 0.55rem);
+  padding: clamp(0.35rem, 0.8vw, 0.65rem);
+  border: 2px solid #d8c9f3;
+  border-radius: 999px;
+  color: #5436a4;
+  background: #fff;
+  font: inherit;
+  font-size: clamp(0.72rem, 1vw, 0.9rem);
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+}
+
+.harakat-toggle:focus-visible,
+.harakat-legend__toggle:focus-visible {
+  outline: 3px solid #263238;
+  outline-offset: 3px;
+}
+
+.harakat-toggle__icon {
+  font-size: 1.25em;
+  line-height: 1;
+}
+
+.harakat-legend {
+  padding: clamp(0.75rem, 1.6vw, 1rem);
+  border: 1px solid #e8dfd3;
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.harakat-legend__toggle {
+  min-height: 44px;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #d8c9f3;
+  border-radius: 999px;
+  color: #5436a4;
+  background: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.harakat-legend__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+  gap: 0.5rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.harakat-legend__item {
+  display: flex;
+  min-height: 3.5rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.35rem;
+  border-radius: 0.65rem;
+  background: #f7f5f1;
+}
+
+.harakat-legend__sample {
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.harakat-legend__names {
+  display: grid;
+  text-align: start;
+}
+
+.harakat-legend__names small {
+  color: #5d6b70;
+  font-size: 0.72rem;
+}
+
+.mark-tooltip {
+  position: fixed;
+  z-index: 20;
+  right: 50%;
+  bottom: 1rem;
+  min-width: 5rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  color: #fff;
+  background: #263238;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  transform: translateX(50%);
+}
+
+.mark-tooltip[hidden] {
+  display: none;
+}

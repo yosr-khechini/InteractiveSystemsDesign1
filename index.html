@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="لعبة تعليمية ممتعة لتعلّم الحروف والكلمات العربية"
+      data-i18n-content="metaDescription"
+    />
+    <title data-i18n="pageTitle">يسروعة الحروف</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="harakat.css" />
+  </head>
+  <body class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="#home" data-i18n-aria="brandAria">
+        <span class="brand__mark" aria-hidden="true" lang="ar" dir="rtl">ي</span>
+        <span data-i18n="brand">يسروعة الحروف</span>
+      </a>
+
+      <nav class="main-nav" data-i18n-aria="navAria">
+        <a class="main-nav__link is-active" href="#home" data-i18n="navHome">الرئيسية</a>
+        <a class="main-nav__link" href="#alphabet-song" data-i18n="navAlphabet">أنشودة الحروف</a>
+        <a class="main-nav__link" href="#vowels-song" data-i18n="navHarakat">أنشودة الحركات</a>
+        <a class="main-nav__link" href="#game" data-i18n="navGame">لعبة اليسروعة</a>
+        <a class="main-nav__link" href="#teacher" data-i18n="navTeacher">وضع المعلم</a>
+      </nav>
+
+      <div class="language-toggle" role="group" data-i18n-aria="languageToggleAria">
+        <button type="button" lang="ar" data-language="ar" aria-pressed="false">العربية</button>
+        <button type="button" lang="pt" data-language="pt" aria-pressed="false">Português</button>
+        <button type="button" lang="en" data-language="en" aria-pressed="false">English</button>
+      </div>
+      <label class="meaning-setting">
+        <input type="checkbox" data-meaning-toggle />
+        <span data-i18n="showMeaningSetting">Show meaning</span>
+      </label>
+      <button
+        class="harakat-toggle"
+        data-harakat-toggle
+        type="button"
+        aria-pressed="true"
+        data-i18n-aria="hideHarakat"
+      >
+        <span class="harakat-toggle__icon" aria-hidden="true">◉</span>
+        <span class="harakat-toggle__label" data-i18n="hideHarakat">إخفاء الحركات</span>
+      </button>
+      <button class="mute-toggle" data-mute-toggle type="button" aria-pressed="false" data-i18n-aria="muteLabel">
+        <span class="mute-toggle__icon" aria-hidden="true">🔊</span>
+      </button>
+      <span class="visually-hidden" data-language-announcement aria-live="polite"></span>
+    </header>
+    <p class="ui-speech-text" data-ui-speech-text aria-live="polite" hidden></p>
+
+    <main id="home" class="page-shell">
+      <section class="hero" aria-labelledby="welcome-title">
+        <div class="hero__copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">هيا نتعلم معًا</p>
+          <h1 id="welcome-title" data-i18n="heroTitle">مرحبا يا صديقي!</h1>
+          <p class="hero__description" data-i18n="heroDescription">
+            رحلة مرحة لاكتشاف الحروف والكلمات العربية مع يسروعة لطيفة.
+          </p>
+          <a class="button button--primary" href="#game" data-i18n="startPlaying">ابدأ اللعب</a>
+        </div>
+
+        <div class="hero__mascot" data-i18n-aria="mascotAlt">
+          <caterpillar-mascot></caterpillar-mascot>
+        </div>
+      </section>
+
+      <section class="feature-grid" data-i18n-aria="featureAria">
+        <a class="feature-card feature-card--peach" href="#alphabet-song">
+          <span class="feature-card__icon" aria-hidden="true">♪</span>
+          <span class="feature-card__title" data-i18n="featureAlphabet">أنشودة الحروف</span>
+          <span class="feature-card__text" data-i18n="featureAlphabetText">نغني ونتعرف إلى الحروف</span>
+        </a>
+        <a class="feature-card feature-card--blue" href="#vowels-song">
+          <span class="feature-card__icon" aria-hidden="true">
+            <span class="mark mark-fatha" lang="ar" dir="rtl">َ</span>
+          </span>
+          <span class="feature-card__title" data-i18n="featureHarakat">أنشودة الحركات</span>
+          <span class="feature-card__text" data-i18n="featureHarakatText">نلعب بأصوات الحروف</span>
+        </a>
+        <a class="feature-card feature-card--green" href="#game">
+          <span class="feature-card__icon" aria-hidden="true">★</span>
+          <span class="feature-card__title" data-i18n="featureGame">لعبة اليسروعة</span>
+          <span class="feature-card__text" data-i18n="featureGameText">نركب الكلمات معًا</span>
+        </a>
+      </section>
+    </main>
+
+    <main id="alphabet-song" class="song-screen" hidden></main>
+    <main id="vowels-song" class="song-screen" hidden></main>
+    <main id="game" class="game-screen" hidden></main>
+
+    <main id="teacher" class="teacher-screen teacher-panel" dir="ltr" hidden>
+      <header class="teacher-panel__header">
+        <div>
+          <h1 data-i18n="teacherTitle">Modo do professor</h1>
+          <p data-i18n="teacherDescription">Crie e reveja atividades de literacia árabe.</p>
+          <p class="teacher-voice-notice" data-speech-voice-notice data-i18n="teacherArabicVoiceMissing" role="status" hidden>
+            Sem voz árabe neste dispositivo. Será usada a voz padrão do navegador; a pronúncia pode variar.
+          </p>
+        </div>
+        <a class="teacher-button teacher-button--secondary teacher-link" href="#ai-log" data-log-toggle data-i18n="teacherLog">Ver registo de IA</a>
+      </header>
+
+      <p class="teacher-ai-status" data-ai-status role="status" data-i18n="teacherStatusChecking">Servidor IA: a verificar…</p>
+      <p class="teacher-server-notice" data-server-notice role="status" hidden>
+        <span data-i18n="teacherServerNotice">Abra a aplicação através de node server.js (não o Live Server) para usar a IA.</span>
+        <span data-i18n="serverUrlLabel">URL:</span>
+        <a href="http://127.0.0.1:3000/">http://127.0.0.1:3000/</a>
+      </p>
+      <form class="teacher-form" data-teacher-form dir="ltr">
+        <label class="teacher-form__theme">
+          <span data-i18n="teacherTheme">Tema</span>
+          <input name="theme" type="text" maxlength="160" data-i18n-placeholder="teacherThemePlaceholder" placeholder="animais da quinta" required />
+        </label>
+        <label>
+          <span data-i18n="resourceType">Tipo de recurso</span>
+          <select name="type">
+            <option value="multiple_choice" data-i18n="multipleChoice">Escolha múltipla</option>
+            <option value="fill_blank" data-i18n="fillBlank">Preencher o espaço</option>
+            <option value="matching" data-i18n="matching">Associação</option>
+            <option value="open_answer" data-i18n="openAnswer">Resposta aberta</option>
+          </select>
+        </label>
+        <label data-options-field>
+          <span data-i18n="optionsCount">Número de opções</span>
+          <select name="optionsCount">
+            <option value="2">2</option>
+            <option value="3" selected>3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+          </select>
+        </label>
+        <button class="teacher-button teacher-button--primary" type="submit">
+          <span data-i18n="generateAi">Gerar com IA</span>
+        </button>
+      </form>
+
+      <label class="teacher-default-setting">
+        <span data-i18n="harakatDefault">Predefinição das harakat para a aula</span>
+        <select data-harakat-default>
+          <option value="visible" data-i18n="visible">Visíveis</option>
+          <option value="hidden" data-i18n="hidden">Ocultas</option>
+        </select>
+      </label>
+
+      <p class="teacher-loading" data-teacher-loading aria-live="polite" hidden>
+        <span class="teacher-loading__spinner" aria-hidden="true"></span>
+        <span data-teacher-loading-label data-i18n="generating">A gerar recurso…</span>
+      </p>
+      <p class="teacher-error" data-teacher-error role="alert" hidden></p>
+
+      <section class="teacher-preview" data-teacher-preview hidden>
+        <div class="teacher-preview__card" data-preview-card></div>
+        <p class="teacher-validation" data-validation-note></p>
+        <button class="teacher-button teacher-button--primary" type="button" data-play-resource>
+          <span data-i18n="play">Jogar</span>
+        </button>
+        <section class="teacher-player" data-teacher-player aria-live="polite" hidden></section>
+      </section>
+
+      <section class="teacher-log" id="ai-log" data-ai-log hidden>
+        <h2 data-i18n="aiLogTitle">Registo recente de chamadas à IA</h2>
+        <p data-i18n="aiLogDescription">Consulta de leitura; apresenta até 20 chamadas recentes.</p>
+        <pre data-call-log></pre>
+      </section>
+    </main>
+
+    <script src="js/i18n/ar.js" defer></script>
+    <script src="js/i18n/pt.js" defer></script>
+    <script src="js/i18n/en.js" defer></script>
+    <script src="js/i18n.js" defer></script>
+    <script src="js/settings.js" defer></script>
+    <script src="js/strings.js" defer></script>
+    <script src="js/arabic-shaping.js" defer></script>
+    <script src="js/game-state.js" defer></script>
+    <script src="js/sfx.js" defer></script>
+    <script src="js/speech.js" defer></script>
+    <script src="js/song-player.js" defer></script>
+    <script src="js/grader.js" defer></script>
+    <script src="js/legend.js" defer></script>
+    <script src="js/caterpillar-game.js" defer></script>
+    <script src="js/teacher-fallbacks.js" defer></script>
+    <script src="js/teacher.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>
