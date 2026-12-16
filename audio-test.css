@@ -1,0 +1,186 @@
+:root {
+  color-scheme: light;
+  font-family: "Cairo", "Tahoma", sans-serif;
+  color: #263238;
+  background: #fffaf0;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+button,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+select {
+  min-height: 44px;
+}
+
+button:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #263238;
+  outline-offset: 3px;
+}
+
+.audio-review {
+  width: min(100%, 1440px);
+  margin: 0 auto;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+
+.audio-review__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.audio-review__header h1 {
+  margin: 0;
+  color: #5436a4;
+  font-size: clamp(1.6rem, 4vw, 2.5rem);
+}
+
+.audio-review__header p {
+  margin: 0.3rem 0 0;
+}
+
+.audio-review__mute,
+.audio-review__export,
+.audio-review__play {
+  padding: 0.55rem 1rem;
+  border: 2px solid #7757c7;
+  border-radius: 0.8rem;
+  color: #5436a4;
+  background: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.audio-review__summary {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  border: 2px solid #d8c9f3;
+  border-radius: 0.9rem;
+  background: #fff;
+  font-weight: 700;
+}
+
+.audio-review__list {
+  display: grid;
+  gap: 1rem;
+}
+
+.audio-review__card {
+  min-width: 0;
+  padding: clamp(0.8rem, 2vw, 1.25rem);
+  border: 1px solid #e8dfd3;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 0.4rem 1.1rem rgb(75 52 120 / 8%);
+}
+
+.audio-review__card h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+  margin: 0 0 0.8rem;
+  color: #5436a4;
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+}
+
+.audio-review__word {
+  direction: rtl;
+  unicode-bidi: isolate;
+}
+
+.audio-review__item-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: 0.75rem;
+}
+
+.audio-review__item {
+  display: grid;
+  align-content: start;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  background: #f7f5f1;
+}
+
+.audio-review__item h3 {
+  margin: 0;
+  color: #5436a4;
+  font-size: 1rem;
+}
+
+.audio-review__play {
+  width: fit-content;
+  min-width: 72px;
+}
+
+.audio-review__item label {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.audio-review__status,
+.audio-review__notes {
+  width: 100%;
+  min-width: 0;
+  padding: 0.5rem;
+  border: 1px solid #b9b1c8;
+  border-radius: 0.45rem;
+  background: #fff;
+}
+
+.audio-review__notes {
+  min-height: 3rem;
+  resize: vertical;
+}
+
+.audio-review__export {
+  min-height: 52px;
+  margin-top: 1rem;
+  color: #fff;
+  background: #7757c7;
+}
+
+.audio-review__export:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.audio-review__error {
+  padding: 0.75rem 1rem;
+  border: 2px solid #a52e32;
+  border-radius: 0.75rem;
+  color: #7d171b;
+  background: #fff;
+}
+
+@media (max-width: 560px) {
+  .audio-review__header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

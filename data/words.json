@@ -1,0 +1,923 @@
+[
+  {
+    "id": 1,
+    "letter": "أ",
+    "letterName": "ألف",
+    "word": "أَسَد",
+    "wordPlain": "أسد",
+    "english": "lion",
+    "segments": [
+      {
+        "base": "أ",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "س",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "د",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/01-alif-asad.png",
+    "audioWord": "assets/audio/words/01-alif-asad.wav",
+    "audioLetter": "assets/audio/letters/01-alif-asad.wav",
+    "audioSound": "assets/audio/sounds/01-alif-asad.wav",
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 2,
+    "letter": "ب",
+    "letterName": "باء",
+    "word": "بَطَّة",
+    "wordPlain": "بطة",
+    "english": "duck",
+    "segments": [
+      {
+        "base": "ب",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ط",
+        "marks": [
+          "َ",
+          "ّ"
+        ]
+      },
+      {
+        "base": "ة",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/02-ba-batta.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 3,
+    "letter": "ت",
+    "letterName": "تاء",
+    "word": "تَاج",
+    "wordPlain": "تاج",
+    "english": "crown",
+    "segments": [
+      {
+        "base": "ت",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ا",
+        "marks": []
+      },
+      {
+        "base": "ج",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/03-ta-taj.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 4,
+    "letter": "ث",
+    "letterName": "ثاء",
+    "word": "ثَعْلَب",
+    "wordPlain": "ثعلب",
+    "english": "fox",
+    "segments": [
+      {
+        "base": "ث",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ع",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "ل",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ب",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/04-tha-thalab.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 5,
+    "letter": "ج",
+    "letterName": "جيم",
+    "word": "جَمَل",
+    "wordPlain": "جمل",
+    "english": "camel",
+    "segments": [
+      {
+        "base": "ج",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "م",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ل",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/05-jim-jamal.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 6,
+    "letter": "ح",
+    "letterName": "حاء",
+    "word": "حِصَان",
+    "wordPlain": "حصان",
+    "english": "horse",
+    "segments": [
+      {
+        "base": "ح",
+        "marks": [
+          "ِ"
+        ]
+      },
+      {
+        "base": "ص",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ا",
+        "marks": []
+      },
+      {
+        "base": "ن",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/06-ha-hisan.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 7,
+    "letter": "خ",
+    "letterName": "خاء",
+    "word": "خُبْز",
+    "wordPlain": "خبز",
+    "english": "bread",
+    "segments": [
+      {
+        "base": "خ",
+        "marks": [
+          "ُ"
+        ]
+      },
+      {
+        "base": "ب",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "ز",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/07-kha-khubz.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 8,
+    "letter": "د",
+    "letterName": "دال",
+    "word": "دِيك",
+    "wordPlain": "ديك",
+    "english": "rooster",
+    "segments": [
+      {
+        "base": "د",
+        "marks": [
+          "ِ"
+        ]
+      },
+      {
+        "base": "ي",
+        "marks": []
+      },
+      {
+        "base": "ك",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/08-dal-dik.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 9,
+    "letter": "ذ",
+    "letterName": "ذال",
+    "word": "ذِئْب",
+    "wordPlain": "ذئب",
+    "english": "wolf",
+    "segments": [
+      {
+        "base": "ذ",
+        "marks": [
+          "ِ"
+        ]
+      },
+      {
+        "base": "ئ",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "ب",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/09-dhal-dhib.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 10,
+    "letter": "ر",
+    "letterName": "راء",
+    "word": "رَجُل",
+    "wordPlain": "رجل",
+    "english": "man",
+    "segments": [
+      {
+        "base": "ر",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ج",
+        "marks": [
+          "ُ"
+        ]
+      },
+      {
+        "base": "ل",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/10-ra-rajul.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 11,
+    "letter": "ز",
+    "letterName": "زاي",
+    "word": "زَهْرَة",
+    "wordPlain": "زهرة",
+    "english": "flower",
+    "segments": [
+      {
+        "base": "ز",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ه",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "ر",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ة",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/11-zay-zahra.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 12,
+    "letter": "س",
+    "letterName": "سين",
+    "word": "سَمَكَة",
+    "wordPlain": "سمكة",
+    "english": "fish",
+    "segments": [
+      {
+        "base": "س",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "م",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ك",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ة",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/12-sin-samaka.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 13,
+    "letter": "ش",
+    "letterName": "شين",
+    "word": "شَمْس",
+    "wordPlain": "شمس",
+    "english": "sun",
+    "segments": [
+      {
+        "base": "ش",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "م",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "س",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/13-shin-shams.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 14,
+    "letter": "ص",
+    "letterName": "صاد",
+    "word": "صَقْر",
+    "wordPlain": "صقر",
+    "english": "falcon",
+    "segments": [
+      {
+        "base": "ص",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ق",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "ر",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/14-sad-saqr.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 15,
+    "letter": "ض",
+    "letterName": "ضاد",
+    "word": "ضِفْدَع",
+    "wordPlain": "ضفدع",
+    "english": "frog",
+    "segments": [
+      {
+        "base": "ض",
+        "marks": [
+          "ِ"
+        ]
+      },
+      {
+        "base": "ف",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "د",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ع",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/15-dad-difda.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 16,
+    "letter": "ط",
+    "letterName": "طاء",
+    "word": "طِفْل",
+    "wordPlain": "طفل",
+    "english": "child",
+    "segments": [
+      {
+        "base": "ط",
+        "marks": [
+          "ِ"
+        ]
+      },
+      {
+        "base": "ف",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "ل",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/16-ta-tifl.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 17,
+    "letter": "ظ",
+    "letterName": "ظاء",
+    "word": "ظَرْف",
+    "wordPlain": "ظرف",
+    "english": "envelope",
+    "segments": [
+      {
+        "base": "ظ",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ر",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "ف",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/17-dha-zarf.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 18,
+    "letter": "ع",
+    "letterName": "عين",
+    "word": "عِنَب",
+    "wordPlain": "عنب",
+    "english": "grapes",
+    "segments": [
+      {
+        "base": "ع",
+        "marks": [
+          "ِ"
+        ]
+      },
+      {
+        "base": "ن",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ب",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/18-ayn-inab.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 19,
+    "letter": "غ",
+    "letterName": "غين",
+    "word": "غَابَة",
+    "wordPlain": "غابة",
+    "english": "forest",
+    "segments": [
+      {
+        "base": "غ",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ا",
+        "marks": []
+      },
+      {
+        "base": "ب",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ة",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/19-ghayn-gaba.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 20,
+    "letter": "ف",
+    "letterName": "فاء",
+    "word": "فِيل",
+    "wordPlain": "فيل",
+    "english": "elephant",
+    "segments": [
+      {
+        "base": "ف",
+        "marks": [
+          "ِ"
+        ]
+      },
+      {
+        "base": "ي",
+        "marks": []
+      },
+      {
+        "base": "ل",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/20-fa-fil.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 21,
+    "letter": "ق",
+    "letterName": "قاف",
+    "word": "قَمَر",
+    "wordPlain": "قمر",
+    "english": "moon",
+    "segments": [
+      {
+        "base": "ق",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "م",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ر",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/21-qaf-qamar.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 22,
+    "letter": "ك",
+    "letterName": "كاف",
+    "word": "كِتَاب",
+    "wordPlain": "كتاب",
+    "english": "book",
+    "segments": [
+      {
+        "base": "ك",
+        "marks": [
+          "ِ"
+        ]
+      },
+      {
+        "base": "ت",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ا",
+        "marks": []
+      },
+      {
+        "base": "ب",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/22-kaf-kitab.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 23,
+    "letter": "ل",
+    "letterName": "لام",
+    "word": "لَحْم",
+    "wordPlain": "لحم",
+    "english": "meat",
+    "segments": [
+      {
+        "base": "ل",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ح",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "م",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/23-lam-lahm.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 24,
+    "letter": "م",
+    "letterName": "ميم",
+    "word": "مَوْز",
+    "wordPlain": "موز",
+    "english": "banana",
+    "segments": [
+      {
+        "base": "م",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "و",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "ز",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/24-mim-mawz.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 25,
+    "letter": "ن",
+    "letterName": "نون",
+    "word": "نَهْر",
+    "wordPlain": "نهر",
+    "english": "river",
+    "segments": [
+      {
+        "base": "ن",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ه",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "ر",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/25-nun-nahr.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 26,
+    "letter": "ه",
+    "letterName": "هاء",
+    "word": "هَرَم",
+    "wordPlain": "هرم",
+    "english": "pyramid",
+    "segments": [
+      {
+        "base": "ه",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ر",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "م",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/26-ha-haram.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 27,
+    "letter": "و",
+    "letterName": "واو",
+    "word": "وَرْد",
+    "wordPlain": "ورد",
+    "english": "roses",
+    "segments": [
+      {
+        "base": "و",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "ر",
+        "marks": [
+          "ْ"
+        ]
+      },
+      {
+        "base": "د",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/27-waw-ward.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  },
+  {
+    "id": 28,
+    "letter": "ي",
+    "letterName": "ياء",
+    "word": "يَد",
+    "wordPlain": "يد",
+    "english": "hand",
+    "segments": [
+      {
+        "base": "ي",
+        "marks": [
+          "َ"
+        ]
+      },
+      {
+        "base": "د",
+        "marks": []
+      }
+    ],
+    "image": "assets/img/28-ya-yad.png",
+    "audioWord": null,
+    "audioLetter": null,
+    "audioSound": null,
+    "audioHarakat": null,
+    "chant": null
+  }
+]
